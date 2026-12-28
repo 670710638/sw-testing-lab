@@ -1,0 +1,11 @@
+TC,weight_kg,distance_km,member,expected_bath,techique
+TC01,0.5,25,none,50,EP
+TC02,2.5,100,member,142.5,EP
+TC03,7.5,250,VIP,255,EP
+TC04,15.0,600,none,550,EP
+TC05,0,25,none,reject,EP
+TC06,25,25,none,reject,EP
+TC07,2.5,25,none,100,EP
+TC08,7.5,100,member,237.5,EP
+TC09,0.5,600,VIP,212.5,EP
+TC10,15.0,25,member,332.5,EP
